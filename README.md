@@ -121,7 +121,7 @@ Want to share your snippets, request features, or discuss the future of MeridiSy
 |---|---|---|---|
 | 💻 **MeridiSync** | High-speed snippet manager (Windows) | [Gumroad (&#36;8)](https://meridius4.gumroad.com/l/meridisync) / [BOOTH (¥1,000)](https://meridistore.booth.pm/items/8790105) | [Try Free](https://meridibrand.com/sync/) |
 | 📅 **MeridiMeet** | Multi-Timezone Scheduler — No ads, No signup | Free | [meridibrand.com/meet](https://meridibrand.com/meet) |
-| 🐾🪄 **MeridiLingo** | 900+ expressions & AI prompts — Language, Culture & AI Prompt Vocabulary | Free | [meridibrand.com/lingo](https://meridibrand.com/lingo) |
+| 🐾🪄 **MeridiLingo** | 1,000+ expressions & AI prompts — Language, Culture & AI Prompt Vocabulary | Free | [meridibrand.com/lingo](https://meridibrand.com/lingo) |
 | 🌌 **MeridiStars** | Planetarium — 88 constellations, 119 locations | Free | [meridibrand.com/stars](https://meridibrand.com/stars) |
 | ☁️ **MeridiSkies** | Sky & weather explorer — clouds, lightning, aurora, foehn & sky colors | Free | [meridibrand.com/skies](https://meridibrand.com/skies) |
 | 🪨 **MeridiGround** | From the sky to Earth's core — rock layers, volcanoes, plate tectonics & 11 world stages | Free | [meridibrand.com/ground](https://meridibrand.com/ground) |
@@ -138,7 +138,7 @@ Want to share your snippets, request features, or discuss the future of MeridiSy
 |---|---|---|---|
 | 💻 **MeridiSync** | 高速スニペット管理ツール (Windows) | [BOOTH (¥1,000)](https://meridistore.booth.pm/items/8790105) | [無料で体験](https://meridibrand.com/sync/) |
 | 📅 **MeridiMeet** | 時差調整ツール — 広告なし・登録不要 | 無料 | [meridibrand.com/meet](https://meridibrand.com/meet) |
-| 🐾🪄 **MeridiLingo** | 900以上の表現と AI プロンプト — 言語・文化・AIプロンプト語彙集 | 無料 | [meridibrand.com/lingo](https://meridibrand.com/lingo) |
+| 🐾🪄 **MeridiLingo** | 1,000以上の表現と AI プロンプト — 言語・文化・AIプロンプト語彙集 | 無料 | [meridibrand.com/lingo](https://meridibrand.com/lingo) |
 | ☁️ **MeridiSkies** | 空と天気の図鑑 — 雲・雷・オーロラ・フェーン・空の色 | 無料 | [meridibrand.com/skies](https://meridibrand.com/skies) |
 | 🌌 **MeridiStars** | ブラウザで動くプラネタリウム — 88星座・世界119か所 | 無料 | [meridibrand.com/stars](https://meridibrand.com/stars) |
 | 🪨 **MeridiGround** | 空の上から地球の中心まで — 地層・火山・プレート、世界の 11 か所 | 無料 | [meridibrand.com/ground](https://meridibrand.com/ground) |
